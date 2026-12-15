@@ -3,10 +3,19 @@ ft_tuple = ("Hello", "toto!")
 ft_set = {"Hello", "tutu!"}
 ft_dict = {"Hello" : "titi!"}
 
+# List
 ft_list[1] = "World!"
-ft_tuple[1] = "France!"
+
+# Tuple
+tmp = list(ft_tuple)
+tmp[1] = "France!"
+ft_tuple = tuple(tmp)
+
+# Set
 ft_set.remove("tutu!")
 ft_set.add("Paris!")
+
+# Dict
 ft_dict["Hello"] = "42Paris!" 
 
 print(ft_list)
