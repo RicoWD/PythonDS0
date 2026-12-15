@@ -8,6 +8,6 @@ def all_thing_is_obj(object: any) -> int:
         print(f"{object} is in the kitchen : {obj_type}")
 
     else:
-        print("Type not found")
+        print("Type not Found")
 
     return 42
